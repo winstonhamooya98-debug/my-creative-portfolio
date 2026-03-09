@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | FolioBlox</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 70% 30%, #ff4d0033 0%, transparent 50%),
+                        radial-gradient(circle at 20% 80%, #6366f122 0%, transparent 50%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: #ff4d00;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .orange-btn {
+            background-color: #ff4d00;
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .orange-btn:hover {
+            background-color: #e64500;
+            transform: translateY(-2px);
+        }
+
+        .nav-link {
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #ff4d00;
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .pricing-card.featured {
+            background: #ff4d00;
+            color: white;
+        }
+
+        .pricing-card.featured .btn-white {
+            background: white;
+            color: #ff4d00;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+    </style>
+</head>
+<body class="hero-gradient">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 px-6 py-6 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tighter">FolioBlox<span class="text-[#ff4d00]">.</span></div>
+            <div class="hidden md:flex space-x-12 font-medium">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+            </div>
+            <a href="#contact" class="orange-btn px-6 py-2 rounded-full font-bold text-sm">Get in touch</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="text-[#ff4d00] font-bold mb-4 uppercase tracking-widest text-sm">Hey, I'm a</p>
+                <h1 class="text-6xl md:text-8xl font-black mb-8 leading-tight">
+                    Creative<br>Director
+                </h1>
+                <div class="grid grid-cols-2 gap-8 text-sm opacity-60">
+                    <div>
+                        <p class="font-bold text-white mb-1">01</p>
+                        <p>Brand Strategy</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white mb-1">02</p>
+                        <p>Visual Identity</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white mb-1">03</p>
+                        <p>Product Design</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-white mb-1">04</p>
+                        <p>Art Direction</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-full h-[600px] rounded-2xl overflow-hidden bg-[#1a1a1a]">
+                    <!-- Placeholder SVG for Hero Image -->
+                    <svg class="w-full h-full object-cover opacity-80" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="500" fill="#1a1a1a"/>
+                        <circle cx="200" cy="200" r="150" fill="url(#paint0_radial)"/>
+                        <defs>
+                            <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 200) rotate(90) scale(150)">
+                                <stop stop-color="#ff4d00" stop-opacity="0.3"/>
+                                <stop offset="1" stop-color="#ff4d00" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="white" font-weight="bold" font-size="20">HERO IMAGE</text>
+                    </svg>
+                </div>
+                <div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl max-w-xs">
+                    <p class="italic text-lg">"Great design should feel invisible."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Section -->
+    <div class="py-12 border-y border-white/5 bg-black/30">
+        <div class="max-w-7xl mx-auto px-6 flex flex-wrap justify-between items-center gap-8 opacity-40 grayscale hover:grayscale-0 transition-all duration-500">
+            <span class="text-xl font-bold">SUPABLOX</span>
+            <span class="text-xl font-bold">HYPERSPACE</span>
+            <span class="text-xl font-bold">FRAMEWORK</span>
+            <span class="text-xl font-bold">ULTRALIGHT</span>
+            <span class="text-xl font-bold">NEXUS</span>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="bg-[#0f0f0f]">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-8 leading-tight">
+                    Designer. Strategist.<br>Creative Partner.
+                </h2>
+                <p class="text-xl text-gray-400 mb-8">
+                    Blending clarity and creativity to build brands with purpose. Focused on clean, intuitive interfaces that solve real-world problems.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full border border-[#ff4d00] flex items-center justify-center text-[#ff4d00]">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p class="text-lg">10+ Years of Industry Experience</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full border border-[#ff4d00] flex items-center justify-center text-[#ff4d00]">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p class="text-lg">Worked with 50+ Global Brands</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="aspect-[3/4] rounded-2xl bg-gray-900 flex items-center justify-center overflow-hidden">
+                    <div class="text-gray-700 font-bold">PORTRAIT 1</div>
+                </div>
+                <div class="aspect-[3/4] rounded-2xl bg-gray-900 flex items-center justify-center overflow-hidden translate-y-8">
+                    <div class="text-gray-700 font-bold">PORTRAIT 2</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section id="projects">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div>
+                    <p class="text-[#ff4d00] font-bold mb-2 uppercase tracking-widest text-sm">Recent Work</p>
+                    <h2 class="text-5xl font-bold">Latest Projects & Collaborations</h2>
+                </div>
+                <p class="max-w-sm text-gray-400">A look at what I've been working on lately—designs, stories, and creative partnerships.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-video bg-[#1a1a1a] rounded-3xl overflow-hidden mb-6 relative">
+                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
+                            <span class="text-[#ff4d00] font-bold">View Case Study →</span>
+                         </div>
+                         <div class="w-full h-full flex items-center justify-center text-gray-800">PROJECT PREVIEW</div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Orange Blox Branding</h3>
+                    <p class="text-gray-500">Visual Identity / Art Direction</p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group cursor-pointer translate-y-12">
+                    <div class="aspect-video bg-[#1a1a1a] rounded-3xl overflow-hidden mb-6 relative">
+                         <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-8">
+                            <span class="text-[#ff4d00] font-bold">View Case Study →</span>
+                         </div>
+                         <div class="w-full h-full flex items-center justify-center text-gray-800">PROJECT PREVIEW</div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Nova Scene Digital</h3>
+                    <p class="text-gray-500">UX Design / Development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="bg-[#0f0f0f]">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-[#ff4d00] font-bold mb-2 uppercase tracking-widest text-sm">Pricing</p>
+            <h2 class="text-5xl font-bold mb-4">Simple Packages for Every Stage</h2>
+            <p class="text-gray-400 max-w-lg mx-auto mb-16">Clear, flexible packages built to fit your brand's unique needs.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Starter -->
+                <div class="glass-card p-10 rounded-3xl text-left pricing-card">
+                    <p class="text-lg font-bold mb-2">Starter</p>
+                    <h3 class="text-4xl font-black mb-6">$1990</h3>
+                    <ul class="space-y-4 mb-10 text-gray-400">
+                        <li><i class="fa-solid fa-check text-[#ff4d00] mr-2"></i> Logo & Branding</li>
+                        <li><i class="fa-solid fa-check text-[#ff4d00] mr-2"></i> 3 Page Website</li>
+                        <li><i class="fa-solid fa-check text-[#ff4d00] mr-2"></i> Basic SEO Setup</li>
+                    </ul>
+                    <button class="w-full py-3 border border-white/10 rounded-full font-bold hover:bg-white hover:text-black transition-colors">Get in touch</button>
+                </div>
+
+                <!-- Pro -->
+                <div class="glass-card p-10 rounded-3xl text-left pricing-card featured relative transform scale-105">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-white text-black text-[10px] font-black uppercase px-4 py-1 rounded-full">Popular</div>
+                    <p class="text-lg font-bold mb-2">Pro Plan</p>
+                    <h3 class="text-4xl font-black mb-6">$2990</h3>
+                    <ul class="space-y-4 mb-10 text-white/80">
+                        <li><i class="fa-solid fa-check mr-2"></i> Everything in Starter</li>
+                        <li><i class="fa-solid fa-check mr-2"></i> Full Visual Identity</li>
+                        <li><i class="fa-solid fa-check mr-2"></i> 6 Page Website</li>
+                        <li><i class="fa-solid fa-check mr-2"></i> Social Media Kit</li>
+                    </ul>
+                    <button class="w-full py-3 bg-white text-black rounded-full font-bold btn-white">Get in touch</button>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="glass-card p-10 rounded-3xl text-left pricing-card">
+                    <p class="text-lg font-bold mb-2">Enterprise</p>
+                    <h3 class="text-4xl font-black mb-6">$4990</h3>
+                    <ul class="space-y-4 mb-10 text-gray-400">
+                        <li><i class="fa-solid fa-check text-[#ff4d00] mr-2"></i> Custom E-commerce</li>
+                        <li><i class="fa-solid fa-check text-[#ff4d00] mr-2"></i> Strategy Workshop</li>
+                        <li><i class="fa-solid fa-check text-[#ff4d00] mr-2"></i> 12 Months Support</li>
+                    </ul>
+                    <button class="w-full py-3 border border-white/10 rounded-full font-bold hover:bg-white hover:text-black transition-colors">Get in touch</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-4xl font-black mb-12">Let's build something<br>meaningful together.</div>
+            <a href="mailto:hello@folioblox.com" class="text-6xl font-black text-[#ff4d00] underline hover:text-white transition-colors duration-500 break-all md:break-normal">hello@folioblox.com</a>
+            
+            <div class="flex justify-center space-x-8 mt-16 text-gray-500 font-medium">
+                <a href="#" class="hover:text-white">Instagram</a>
+                <a href="#" class="hover:text-white">LinkedIn</a>
+                <a href="#" class="hover:text-white">Dribbble</a>
+                <a href="#" class="hover:text-white">Twitter</a>
+            </div>
+            
+            <p class="mt-20 text-sm text-gray-600">© 2024 FolioBlox Creative Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll navigation effect
+        const navbar = document.getElementById('navbar');
+        window.onscroll = function() {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-black/80', 'backdrop-blur-md', 'py-4');
+                navbar.classList.remove('py-6');
+            } else {
+                navbar.classList.remove('bg-black/80', 'backdrop-blur-md', 'py-4');
+                navbar.classList.add('py-6');
+            }
+        };
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
